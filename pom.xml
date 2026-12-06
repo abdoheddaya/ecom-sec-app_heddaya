@@ -13,7 +13,7 @@
     <version>0.0.1-SNAPSHOT</version>
     <name>ecom-sec-app</name>
     <description>ecom-sec-app</description>
-    <url>https://github.com/abdoheddaya/ecom-sec-app</url>
+    <url>https://github.com/abdoheddaya/ecom-sec-app_heddaya</url>
     <licenses>
         <license/>
     </licenses>
@@ -21,9 +21,9 @@
         <developer/>
     </developers>
     <scm>
-        <connection>scm:git:https://github.com/abdoheddaya/ecom-sec-app.git</connection>
-        <developerConnection>scm:git:git@github.com:abdoheddaya/ecom-sec-app.git</developerConnection>
-        <url>https://github.com/abdoheddaya/ecom-sec-app</url>
+        <connection>scm:git:https://github.com/abdoheddaya/ecom-sec-app_heddaya.git</connection>
+        <developerConnection>scm:git:git@github.com:abdoheddaya/ecom-sec-app_heddaya.git</developerConnection>
+        <url>https://github.com/abdoheddaya/ecom-sec-app_heddaya</url>
     </scm>
     <properties>
         <java.version>17</java.version>

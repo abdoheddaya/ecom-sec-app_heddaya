@@ -1,12 +1,13 @@
 # Provenance et historique
 
-- Dépôt source : https://github.com/HaleemaOKSM/ecom-sec-app
-- Révision source importée : `5bb48050e6d5796d3dd33155a48b226b567b57de`.
-- Dépôt de destination : https://github.com/abdoheddaya/ecom-sec-app
-- Historique antérieur complet : [archive/history-before-import-20261206215103](https://github.com/abdoheddaya/ecom-sec-app/tree/archive/history-before-import-20261206215103), dernier commit `a7ceee1672bbcc1dd01cb4955aaccc6b6dc5c468`.
+- Dépôt de destination : https://github.com/abdoheddaya/ecom-sec-app_heddaya
+- Version adaptée et validée utilisée pour cet import : https://github.com/abdoheddaya/ecom-sec-app, commit `121a213225d75cf92f092dee02aed9cb9c45f313`.
+- Dépôt source initial : https://github.com/HaleemaOKSM/ecom-sec-app
+- Révision source initiale : `5bb48050e6d5796d3dd33155a48b226b567b57de`.
+- Historique d’origine archivé dans le dépôt précédent : https://github.com/abdoheddaya/ecom-sec-app/tree/archive/history-before-import-20261206215103
 
-Cette reprise, sa modification et sa publication reposent sur l'autorisation déclarée par le responsable du dépôt. Aucune licence de projet n'était fournie dans la révision source inspectée ; aucune nouvelle licence n'a été ajoutée. Les avis tiers applicables sont conservés.
+Le responsable de ce dépôt a déclaré disposer de l'autorisation de reprendre, modifier et publier ce projet. Aucune licence de projet n'était fournie dans la révision source inspectée ; aucune nouvelle licence n'a été ajoutée. Les mentions et avis tiers sont conservés.
 
-Les nouveaux commits de main documentent l'import d'un instantané existant et sa documentation. Leur auteur n'est pas présenté comme l'auteur initial de l'ensemble du code. Les noms, adresses et dates des anciens commits ne sont pas modifiés ; ils restent consultables dans l'archive.
+Ce nouveau dépôt n'importe pas l'ancien historique Git. Ses deux nouveaux commits, à leurs dates réelles, concernent uniquement l'import de l'instantané et l'adaptation des liens et de la documentation. Leur auteur n'est pas présenté comme l'auteur initial de l'ensemble du code. Les anciens dépôts, leurs commits et leurs auteurs ne sont pas modifiés.
 
-Le code de l'application est identique à celui de la version validée avant ce nouvel import. Seuls README.md, VERIFICATION.md et ce document de provenance changent. Les captures historiques, y compris d'éventuels secrets de démonstration, restent dans l'archive ; tout secret réel qui y aurait figuré doit être révoqué.
+Le code applicatif et les tests sont identiques à la version validée ci-dessus ; seuls la documentation, les liens Maven/SCM et l'URL du serveur de configuration sont adaptés à ce nouveau dépôt. Les tests et leurs limites sont détaillés dans [VERIFICATION.md](VERIFICATION.md).

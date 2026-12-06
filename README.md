@@ -1,10 +1,10 @@
-# ecom-sec-app
+# ecom-sec-app_heddaya
 
 Application e-commerce sécurisée avec Spring Boot, Angular et Keycloak.
 
-Dépôt : [abdoheddaya/ecom-sec-app](https://github.com/abdoheddaya/ecom-sec-app).
+Dépôt : [abdoheddaya/ecom-sec-app_heddaya](https://github.com/abdoheddaya/ecom-sec-app_heddaya).
 
-Ce dépôt reprend un projet existant avec autorisation. Les nouveaux commits décrivent l'import de cette version et sa documentation ; ils ne revendiquent pas la création du code d'origine. Les anciens commits et leurs auteurs sont conservés dans [la branche d'archive](https://github.com/abdoheddaya/ecom-sec-app/tree/archive/history-before-import-20261206215103). Voir [PROVENANCE.md](PROVENANCE.md).
+Ce dépôt indépendant importe une version déjà adaptée et validée, avec autorisation. Ses nouveaux commits décrivent l'import et l'adaptation à ce dépôt, et non la création de l'ensemble du code. Voir [PROVENANCE.md](PROVENANCE.md) pour les dépôts et l'historique d'origine.
 
 ## Prérequis et exécution
 

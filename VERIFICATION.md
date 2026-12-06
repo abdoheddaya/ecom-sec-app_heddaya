@@ -33,6 +33,6 @@ Les tests autonomes ne remplacent pas les scénarios avec services réels. Les s
 
 Historique d’origine conservé sur la branche d’archive ; avis tiers conservés. Aucune licence nouvelle ajoutée. Les identifiants du realm Keycloak importé sont des données publiques de démonstration locale, jamais à réutiliser en production. Les anciennes captures restent dans l’historique ; révoquer tout secret réel qui y aurait figuré.
 
-## Nouvel import de main
+## Publication dans ecom-sec-app_heddaya
 
-La branche principale utilise désormais deux nouveaux commits d'import et de documentation. L'ancien historique est intégralement conservé sur [archive/history-before-import-20261206215103](https://github.com/abdoheddaya/ecom-sec-app/tree/archive/history-before-import-20261206215103), au commit `a7ceee1672bbcc1dd01cb4955aaccc6b6dc5c468`. Ce changement ne modifie pas le code validé ci-dessus et ne réattribue aucun ancien commit.
+Cette version importe l'instantané validé du commit `121a213225d75cf92f092dee02aed9cb9c45f313` de [abdoheddaya/ecom-sec-app](https://github.com/abdoheddaya/ecom-sec-app), avec un historique neuf. Les résultats de tests ci-dessus concernent cet instantané ; le code applicatif et les tests sont inchangés. Les liens, coordonnées de dépôt et l'URL Git de configuration sont adaptés au nouveau dépôt. La cohérence des POM, des liens locaux et du nouvel historique est vérifiée avant publication. Aucun ancien commit ni auteur n'est réattribué.
